@@ -4,14 +4,14 @@ PRODID:-//Ayuntamiento de Cabeza la Vaca//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-feria-de-san-benito-2026@cabeza-la-vaca.agenda
-DTSTAMP:20261231T131552Z
-DTSTART;VALUE=DATE:20260711
-DTEND;VALUE=DATE:20260712
+UID:fiesta-feria-de-san-benito-2028@cabeza-la-vaca.agenda
+DTSTAMP:20270101T134720Z
+DTSTART;VALUE=DATE:20280711
+DTEND;VALUE=DATE:20280712
 SUMMARY:Feria de San Benito
 LOCATION:Del 9 al 12 de julio en 2026\; el patrón es San Benito\, el 11\, 
  Cabeza la Vaca
 URL:https://alvarotaiagu.github.io/ayuntamiento-cabeza-la-vaca-web/agenda.h
- tml#evento-fiesta-feria-de-san-benito-2026
+ tml#evento-fiesta-feria-de-san-benito-2028
 END:VEVENT
 END:VCALENDAR

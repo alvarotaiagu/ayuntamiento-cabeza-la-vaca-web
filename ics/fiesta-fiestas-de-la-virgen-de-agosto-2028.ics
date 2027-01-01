@@ -4,13 +4,13 @@ PRODID:-//Ayuntamiento de Cabeza la Vaca//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-fiestas-de-la-virgen-de-agosto-2026@cabeza-la-vaca.agenda
-DTSTAMP:20261231T131552Z
-DTSTART;VALUE=DATE:20260815
-DTEND;VALUE=DATE:20260816
+UID:fiesta-fiestas-de-la-virgen-de-agosto-2028@cabeza-la-vaca.agenda
+DTSTAMP:20270101T134720Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
 SUMMARY:Fiestas de la Virgen de Agosto
 LOCATION:Del 14 al 16 de agosto\, Cabeza la Vaca
 URL:https://alvarotaiagu.github.io/ayuntamiento-cabeza-la-vaca-web/agenda.h
- tml#evento-fiesta-fiestas-de-la-virgen-de-agosto-2026
+ tml#evento-fiesta-fiestas-de-la-virgen-de-agosto-2028
 END:VEVENT
 END:VCALENDAR

@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Cabeza la Vaca//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-vela-de-santa-ana-2026@cabeza-la-vaca.agenda
-DTSTAMP:20261231T131552Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
+UID:fiesta-vela-de-santa-ana-2028@cabeza-la-vaca.agenda
+DTSTAMP:20270101T134720Z
+DTSTART;VALUE=DATE:20280725
+DTEND;VALUE=DATE:20280726
 SUMMARY:Velá de Santa Ana
 URL:https://alvarotaiagu.github.io/ayuntamiento-cabeza-la-vaca-web/agenda.h
- tml#evento-fiesta-vela-de-santa-ana-2026
+ tml#evento-fiesta-vela-de-santa-ana-2028
 END:VEVENT
 END:VCALENDAR
